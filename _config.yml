@@ -21,7 +21,7 @@ repository               : "chikit2077/chikit2077.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "me.png"
+  avatar           : "me.jpg"
   name             : "Zhijie (James) He"
   pronouns         : "he/him"  
   bio              : "Graduate student at Northwest A&F University"
