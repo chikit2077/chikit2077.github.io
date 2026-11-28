@@ -23,12 +23,12 @@ author:
   # Biographic information
   avatar           : "me.jpg"
   name             : "Zhijie (James) He"
-  pronouns         : "he/him"  
-  bio              : "Graduate student at Northwest A&F University"
-  location         : "Guangzhou, Guangdong"
+  pronouns         : "he/him"
+  bio              : "PhD Student at The Chinese University of Hong Kong"
+  location         : "Hong Kong"
   # employer         : "Red Brick University"
   uri              : # URL
-  email            : "zhijie.he@nwafu.edu.cn" 
+  email            : "zhijie.he@link.cuhk.edu.hk" 
 
   # Academic websites
   academia         : # URL
